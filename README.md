@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Arnobm45/LeetCode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Arnobm45/LeetCode/tree/master/0015-3sum) |
+| [0039-combination-sum](https://github.com/Arnobm45/LeetCode/tree/master/0039-combination-sum) |
 | [0354-russian-doll-envelopes](https://github.com/Arnobm45/LeetCode/tree/master/0354-russian-doll-envelopes) |
 ## Binary Search
 |  |
@@ -96,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Arnobm45/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/Arnobm45/LeetCode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
