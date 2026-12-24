@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Arnobm45/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Arnobm45/LeetCode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/Arnobm45/LeetCode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/Arnobm45/LeetCode/tree/master/0258-add-digits) |
 ## Simulation
 |  |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Arnobm45/LeetCode/tree/master/0258-add-digits) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Arnobm45/LeetCode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
