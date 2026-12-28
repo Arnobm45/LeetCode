@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Arnobm45/LeetCode/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/Arnobm45/LeetCode/tree/master/0049-group-anagrams) |
 | [0354-russian-doll-envelopes](https://github.com/Arnobm45/LeetCode/tree/master/0354-russian-doll-envelopes) |
+| [0867-transpose-matrix](https://github.com/Arnobm45/LeetCode/tree/master/0867-transpose-matrix) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arnobm45/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Binary Search
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Arnobm45/LeetCode/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/Arnobm45/LeetCode/tree/master/0867-transpose-matrix) |
 ## Number Theory
 |  |
 | ------- |
@@ -144,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arnobm45/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/Arnobm45/LeetCode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
